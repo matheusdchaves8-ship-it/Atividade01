@@ -9,3 +9,15 @@ Arquivos não rastreados:
 respostas.txt
 
 Nada adicionado ao commit, mas arquivos não rastreados presentes (use "git add" para rastrear)
+ ESCOD
+diff --git a/tarefas.txt b/tarefas.txt
+index d824411..d556618 100644
+--- a/tarefas.txt
++++ b/tarefas.txt
+@@ -1,3 +1,4 @@
+ Comprar pão
+ Estudar Git
+-Fazer exercícios
+\ No newline at end of file
++Fazer exercícios
++ler documentação Versionamento

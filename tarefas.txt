@@ -1,3 +1,4 @@
 Comprar pão
 Estudar Git
 Fazer exercícios
+ler documentação Versionamento
