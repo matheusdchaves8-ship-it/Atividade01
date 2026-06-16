@@ -20,4 +20,6 @@ index d824411..d556618 100644
 -Fazer exercícios
 \ No newline at end of file
 +Fazer exercícios
-+ler documentação Versionamento
++ler documentação Versionamento 
+no git log a 
+Apresenta "remove tarefa incorreta" e instruções
